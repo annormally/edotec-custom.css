@@ -1,0 +1,2336 @@
+/* Put all your custom changes here */
+
+body {
+    padding: 0 !important;
+}
+
+.edotec-b2b {
+    .footer-b2c {
+        display: none;
+    }
+}
+
+.edotec-b2c {
+    .footer-b2b {
+        display: none;
+    }
+}
+
+/* Footer newsletter */
+/* ===== FIX FONT (IMPORTANT) ===== */
+.edotec-newsletter-form__title {
+    text-align: center;
+    font-size: 26px;
+}
+
+.edotec-newsletter-form__title_B {
+    font-size: 26px;
+    font-weight: bold;
+    margin-left: 5px;
+}
+
+.c-footer__newsletter-content {
+    margin: 20px;
+}
+
+.edotec-newsletter-form__subtitle {
+    color: white;
+    font-size: 13px;
+    text-align: left;
+}
+
+.c-footer__powered-seliton {
+    display: none !important;
+}
+
+/* ===== FIX OVERLAP ===== */
+.c-footer__newsletter-wrapper {
+    position: relative;
+    margin-top: 0 !important;
+    top: auto !important;
+    transform: none !important;
+    height: auto;
+}
+
+/* ===== STRUCTURĂ FLEX ===== */
+.c-footer__input-and-button-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+/* ===== FIX INPUT OVERFLOW ===== */
+.c-footer__newsletter-input,
+.c-footer__subscribe-button-submit {
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+
+@media (max-width: 1100px) {
+  .c-footer__subscribe-button-submit {
+    max-width: 100px;
+  }
+  
+  .c-footer__input-and-button-wrapper {
+
+    margin: 10px;
+  }
+}
+
+/* ===== TABLET ===== */
+@media (max-width: 1100px) {
+
+    .c-footer__newsletter-wrapper {
+        margin-top: 0 !important;
+    }
+
+    .c-footer__input-and-button-wrapper {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .c-footer__newsletter-input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .c-footer__subscribe-button-submit {
+        width: 100%;
+    }
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 600px) {
+
+    .c-footer__newsletter-wrapper {
+        padding: 20px 15px;
+    }
+
+    .c-footer__newsletter-title {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .edotec-newsletter-form__subtitle {
+        text-align: center;
+        font-size: 14px;
+    }
+
+    .c-footer__newsletter-input {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .c-footer__subscribe-button-submit {
+        padding: 12px;
+        font-size: 14px;
+    }
+}
+
+/* ===== MOBILE MIC (320px FIX FINAL) ===== */
+@media (max-width: 360px) {
+
+    .edotec-newsletter-form__title {
+        font-size: 18px;
+    }
+
+    .edotec-newsletter-form__title_B {
+        font-size: 18px;
+    }
+
+    .edotec-newsletter-form__subtitle {
+        font-size: 12px;
+        text-align: center;
+    }
+
+    .c-footer__newsletter-wrapper {
+        padding: 15px 10px;
+    }
+
+    .c-footer__input-and-button-wrapper {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .c-footer__newsletter-input {
+        width: 100%;
+        margin-bottom: 8px;
+    }
+
+    .c-footer__subscribe-button-submit {
+        width: 100%;
+    }
+}
+
+.c-footer__newsletter-empty-space {
+    display: none !important;
+}
+
+/* Edotec parking sensor */
+    .edotec-pts {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #222;
+        }
+
+        .edotec-pts__title {
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .edotec-pts__intro {
+            font-size: 15px;
+            margin-bottom: 15px;
+        }
+
+        .edotec-pts__features {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-bottom: 15px;
+        }
+
+        .edotec-pts__item {
+            background: #f5f5f5;
+            padding: 8px 10px;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .edotec-pts__important {
+            background: #fff3cd;
+            border-left: 4px solid #ff9800;
+            padding: 10px;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        .edotec-pts__note {
+            font-size: 12px;
+            color: #777;
+        }
+
+        .edotec-compatibility {
+            margin-top: 15px;
+            margin-bottom: 15px;
+            padding: 10px;
+            background: #eef6ff;
+            border-left: 4px solid #2196f3;
+            font-size: 14px;
+        }
+/* Edotec parking sensor */
+
+/* Add size on icon -- remove manually code when it is not used */
+.c-product-grid__custom-icons.icon-possition-top-right{
+    background-size: 50px 50px !important;
+    background-position-y: 5px !important;
+    }
+    
+/* ======================== */
+/* New model of description */
+/* ======================== */
+.product-description {
+    --content-max-width: 1448px;
+    width: min(100%, var(--content-max-width));
+    margin: 0 auto;
+}
+
+.vehicle-info {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+.vehicle-info__item,
+.info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 16px 20px;
+    border: 1px solid rgba(60, 60, 60, 0.14);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.42);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+.vehicle-info__label,
+.info__label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: rgba(34, 34, 34, 0.68);
+}
+
+.vehicle-info__value,
+.info__value {
+    min-height: 1.5rem;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1f1f1f;
+}
+
+.vehicle-info__value:empty::before,
+.info__value:empty::before {
+    color: rgba(34, 34, 34, 0.42);
+}
+
+.product-badge {
+    margin-top: 16px;
+}
+
+.vehicle-visuals {
+    box-sizing: border-box;
+    display: grid;
+    width: 100%;
+    max-width: var(--content-max-width);
+    gap: 12px;
+    margin-top: 16px;
+    margin-inline: auto;
+    padding-inline: 12px;
+}
+
+.vehicle-visuals__panel {
+    box-sizing: border-box;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    padding: 16px;
+    border: 1px solid rgba(60, 60, 60, 0.14);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.42);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+.vehicle-visuals__title-box {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 6px;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.vehicle-visuals__title-label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: rgba(34, 34, 34, 0.68);
+    display: none;
+}
+
+.vehicle-visuals__title-value {
+    min-height: 1.5rem;
+    margin: 0;
+    font-size: 1.125rem;
+    font-weight: 800;
+    color: #1f1f1f;
+}
+
+.vehicle-visuals__gallery {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    gap: 12px;
+}
+
+.vehicle-visuals__card {
+    margin: 0;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid rgba(60, 60, 60, 0.1);
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.72);
+}
+
+.vehicle-visuals__card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.vehicle-visuals__caption {
+    margin-top: 10px;
+    text-align: center;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #1f1f1f;
+}
+
+.product-badge--plugplay {
+    display: block;
+    background: rgba(198, 40, 40, 0.12);
+    border-left: 3px solid #c62828;
+    padding: 12px 14px;
+    border-radius: 0 6px 6px 0;
+    color: #c62828;
+}
+
+.product-badge__text {
+    margin: 0;
+    color: inherit;
+    font-size: inherit;
+    font-weight: inherit;
+    line-height: 1.4;
+}
+
+.section--limitations {
+    background: rgba(255, 200, 0, 0.12);
+    border-left: 3px solid #f0c040;
+    padding: 12px 14px;
+    margin-top: 16px;
+    border-radius: 0 6px 6px 0;
+    font-size: 13px;
+    color: #f0c040;
+}
+
+.section--accessories {
+    background: rgba(100, 200, 100, 0.1);
+    border-left: 3px solid #5cb85c;
+    padding: 12px 14px;
+    margin-top: 10px;
+    margin-bottom: 24px;
+    border-radius: 0 6px 6px 0;
+    font-size: 13px;
+    color: #5cb85c;
+}
+
+.section__title {
+    margin: 0 0 10px;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.section--gallery .section__title,
+.section--video .section__title {
+    display: none;
+}
+
+.content-entry {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 12px;
+    align-items: start;
+}
+
+.content-entry__body {
+    order: 1;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: #000000;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 10px 10px 10px 0px;
+}
+
+.content-entry__media {
+    order: 2;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.content-entry__media img {
+    display: block;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    object-fit: contain;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.section--gallery [data-sub-block="list"] {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+}
+
+.section--gallery .content-entry {
+    display: block;
+    width: 100%;
+    max-width: var(--content-max-width);
+    margin-top: 0;
+}
+
+.section--gallery .content-entry__body:empty {
+    display: none;
+}
+
+.section--gallery .content-entry__media {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    justify-content: center;
+    align-items: center;
+}
+
+.section--gallery .content-entry__media img {
+    display: block;
+    width: 100%;
+    max-width: var(--content-max-width);
+    height: auto;
+    min-height: 0;
+    object-fit: contain;
+}
+
+.section--video [data-sub-block="list"] {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.section--video {
+    margin-top: 24px;
+}
+
+.section--video .content-entry {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 0;
+}
+
+.section--video .content-entry__body:empty {
+    display: none;
+}
+
+.section--video .content-entry__media {
+    width: 100%;
+    max-width: var(--content-max-width);
+    margin: 0 auto;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #000000;
+}
+
+.section--video .content-entry__media iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+}
+
+@media (min-width: 768px) {
+    .vehicle-info {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .vehicle-visuals {
+        gap: 16px;
+        padding-inline: 20px;
+    }
+
+    .vehicle-visuals__panel {
+        padding: 20px;
+    }
+
+    .vehicle-visuals__gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .vehicle-visuals__card img {
+        aspect-ratio: 16 / 10;
+    }
+
+    .content-entry {
+        grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.65fr);
+        column-gap: 20px;
+    }
+
+    .section--video .content-entry {
+        display: flex;
+    }
+}
+
+@media (min-width: 1024px) {
+    .vehicle-info {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .vehicle-visuals {
+        gap: 20px;
+        padding-inline: 0;
+    }
+
+    .vehicle-visuals__panel {
+        width: 100%;
+        max-width: 100%;
+        padding: 24px;
+    }
+
+    .vehicle-visuals__gallery {
+        gap: 20px;
+    }
+
+    .vehicle-visuals__card img {
+        aspect-ratio: 16 / 9;
+    }
+
+    .content-entry {
+        grid-template-columns: minmax(0, 1.5fr) minmax(320px, 0.7fr);
+        column-gap: 24px;
+    }
+}
+
+/* ======================== */
+/* New model of description */
+/* ======================== */
+
+.vehicle-infotainment {
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    max-width: 100%;
+    gap: 16px;
+    margin-top: 16px;
+    align-items: start;
+    clear: both;
+}
+
+.vehicle-infotainment > * {
+    box-sizing: border-box;
+    min-width: 0;
+}
+
+.vehicle-infotainment > h3:not(.vehicle-infotainment__intro) {
+    display: none;
+}
+
+.vehicle-infotainment__intro {
+    grid-column: 1 / -1;
+    margin: 0;
+    padding: 18px 20px;
+    border: 1px solid rgba(60, 60, 60, 0.12);
+    border-radius: 18px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(245, 247, 250, 0.82));
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #1f1f1f;
+}
+
+.vehicle-infotainment__intro b {
+    color: #111111;
+    font-size: 18px;
+}
+
+.infotainment-cards-grid {
+    box-sizing: border-box;
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    max-width: 100%;
+    gap: 16px;
+    align-items: start;
+}
+
+.infotainment-cards-grid > .infotainment-card,
+.vehicle-infotainment > .infotainment-card {
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    align-self: stretch;
+}
+
+.infotainment-card {
+    box-sizing: border-box;
+    display: grid;
+    align-content: start;
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+    gap: 16px;
+    padding: 20px;
+    border: 1px solid rgba(60, 60, 60, 0.12);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.72);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+}
+
+.infotainment-card__header,
+.infotainment-card__group {
+    display: grid;
+}
+
+.infotainment-card__header {
+    gap: 6px;
+}
+
+.infotainment-card__group {
+    gap: 10px;
+}
+
+.infotainment-card__eyebrow {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(34, 34, 34, 0.56);
+}
+
+.infotainment-card__title,
+.infotainment-card__group-title {
+    margin: 0;
+    color: #111111;
+}
+
+.infotainment-card__title {
+    font-size: 1.15rem;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+.infotainment-card__description {
+    margin: 0;
+    font-size: 0.98rem;
+    line-height: 1.65;
+    color: rgba(17, 17, 17, 0.86);
+    overflow-wrap: anywhere;
+}
+
+.infotainment-card__group-title {
+    font-size: 0.95rem;
+    font-weight: 800;
+    color: #1f1f1f;
+}
+
+.infotainment-card__list {
+    margin: 0;
+    padding-left: 20px;
+    display: grid;
+    gap: 8px;
+    list-style: disc;
+    color: rgba(17, 17, 17, 0.82);
+    line-height: 1.55;
+}
+
+.infotainment-card__list li {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.infotainment-card__list li::marker {
+    color: #c62828;
+}
+
+.infotainment-card--rmc {
+    border-top: 4px solid #8e9aa6;
+}
+
+.infotainment-card--mmi3g {
+    border-top: 4px solid #c62828;
+}
+
+.infotainment-card--mib {
+    border-top: 4px solid #1565c0;
+}
+
+.product-badge--plugplay {
+    display: block;
+    background: rgba(198, 40, 40, 0.12);
+    border-left: 3px solid #c62828;
+    padding: 12px 14px;
+    border-radius: 0 6px 6px 0;
+    color: #c62828;
+}
+
+.product-badge__text {
+    margin: 0;
+    color: inherit;
+    font-size: inherit;
+    font-weight: inherit;
+    line-height: 1.4;
+}
+
+.feature-inline-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    margin: 0;
+    padding-left: 20px;
+}
+
+.feature-inline-list li {
+    white-space: normal;
+}
+
+@media (max-width: 767.98px) {
+    .infotainment-card,
+    .vehicle-infotainment__intro {
+        padding: 18px;
+    }
+}
+
+@media (min-width: 768px) {
+    .content-entry {
+        grid-template-columns: 1fr;
+        row-gap: 16px;
+    }
+
+    .vehicle-infotainment__intro {
+        padding: 20px 24px;
+    }
+
+    .infotainment-cards-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1024px) {
+    .content-entry {
+        grid-template-columns: 1fr;
+        row-gap: 16px;
+    }
+
+    .infotainment-cards-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+    }
+}
+
+
+/* Lenovo Briliante Description */
+.lenovo-description {
+    --lenovo-text-width: 760px;
+    --lenovo-media-width: 320px;
+    --lenovo-gap: 20px;
+    --lenovo-gap-lg: 28px;
+    --lenovo-section-width: 1320px;
+    --lenovo-text: #1f232b;
+    --lenovo-muted: #4b515c;
+    --lenovo-heading: #121317;
+    font-family: "Montserrat", "Segoe UI", sans-serif;
+    color: var(--lenovo-text);
+}
+
+.lenovo-description > * + * {
+    margin-top: 28px;
+}
+
+.lenovo-description img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.lenovo-hero,
+.lenovo-themes,
+.lenovo-dual-system,
+.lenovo-display,
+.lenovo-performance,
+.lenovo-cameras,
+.lenovo-connectivity,
+.lenovo-audio,
+.lenovo-bluetooth,
+.lenovo-splitscreen,
+.lenovo-clocks,
+.lenovo-description > div:not(.lenovo-hero):not(.lenovo-clocks) {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: var(--lenovo-section-width);
+    margin-inline: auto;
+}
+
+.lenovo-hero {
+    display: grid;
+    gap: var(--lenovo-gap);
+}
+
+.lenovo-hero__media {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.lenovo-hero__content {
+    display: grid;
+    gap: 18px;
+    align-content: center;
+    justify-items: start;
+}
+
+.lenovo-hero__brand {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.lenovo-hero__taglines,
+.lenovo-hero__models {
+    display: grid;
+    gap: 8px;
+}
+
+.lenovo-logo {
+    display: inline-flex;
+    align-items: center;
+    color: #e1251b;
+    font-size: 46px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.lenovo-brilliant {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 7px;
+    background: #14162a;
+    color: #f4f4f6;
+    font-family: "Michroma", sans-serif;
+    font-size: 20px;
+    line-height: 1;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    text-shadow: 0 0 0.5px #ffffff;
+}
+
+.lenovo-brilliant .a-letter {
+    display: inline-block;
+    transform: translateY(-1px) scaleX(1.1);
+}
+
+.lenovo-hero__title-line {
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1.08;
+    color: #2c2d31;
+}
+
+.lenovo-hero__models {
+    padding-top: 18px;
+    border-top: 2px solid rgba(44, 45, 49, 0.4);
+}
+
+.lenovo-hero__models-title {
+    display: inline-block;
+    margin-bottom: 10px;
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: 0.04em;
+    color: var(--lenovo-heading);
+}
+
+.lenovo-hero__models-text {
+    display: inline-block;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.4;
+    letter-spacing: 0.14em;
+    color: #22252c;
+}
+
+.lenovo-description > div:not(.lenovo-hero):not(.lenovo-clocks) img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.lenovo-hero__image,
+.lenovo-final-banner__image,
+.lenovo-themes__image,
+.lenovo-dual-system__image,
+.lenovo-display__image,
+.lenovo-performance__image,
+.lenovo-cameras__image,
+.lenovo-connectivity__image,
+.lenovo-audio__image,
+.lenovo-bluetooth__image,
+.lenovo-splitscreen__image,
+.lenovo-clocks__primary-image,
+.lenovo-clocks__secondary-image {
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.lenovo-hero__image {
+    max-height: 560px;
+}
+
+.lenovo-feature-banner img {
+    max-height: 860px;
+}
+
+.lenovo-final-banner__image {
+    max-height: 640px;
+    margin-inline: auto;
+}
+
+.lenovo-themes {
+    display: grid;
+    gap: var(--lenovo-gap);
+    padding: 0;
+}
+
+.lenovo-themes__intro,
+.lenovo-themes__list-wrap,
+.lenovo-dual-system__content,
+.lenovo-display__content,
+.lenovo-performance__content,
+.lenovo-cameras__content,
+.lenovo-connectivity__content,
+.lenovo-audio__content,
+.lenovo-bluetooth__content,
+.lenovo-splitscreen__content,
+.lenovo-clocks__side {
+    width: 100%;
+    max-width: var(--lenovo-text-width);
+    justify-self: start;
+    text-align: left;
+}
+
+.lenovo-themes__intro {
+    display: grid;
+    gap: 10px;
+}
+
+.lenovo-themes__intro p {
+    margin: 0;
+}
+
+.lenovo-themes__intro p:first-child {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--lenovo-heading);
+}
+
+.lenovo-themes__intro p:last-child {
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.6;
+    color: #474c57;
+}
+
+.lenovo-themes__layout,
+.lenovo-dual-system,
+.lenovo-display,
+.lenovo-performance,
+.lenovo-cameras,
+.lenovo-connectivity,
+.lenovo-audio,
+.lenovo-bluetooth,
+.lenovo-splitscreen,
+.lenovo-clocks {
+    display: grid;
+    gap: var(--lenovo-gap);
+    align-items: center;
+}
+
+.lenovo-dual-system,
+.lenovo-clocks {
+    align-items: start;
+}
+
+.lenovo-themes__media,
+.lenovo-dual-system__media,
+.lenovo-display__media,
+.lenovo-performance__media,
+.lenovo-cameras__media,
+.lenovo-connectivity__media,
+.lenovo-audio__media,
+.lenovo-bluetooth__media,
+.lenovo-splitscreen__media,
+.lenovo-clocks__primary-media,
+.lenovo-clocks__secondary-media {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+    max-width: var(--lenovo-media-width);
+    justify-self: center;
+}
+
+.lenovo-themes__media,
+.lenovo-splitscreen__media {
+    max-width: 420px;
+}
+
+.lenovo-display__image,
+.lenovo-performance__image,
+.lenovo-cameras__image,
+.lenovo-connectivity__image,
+.lenovo-audio__image,
+.lenovo-bluetooth__image,
+.lenovo-splitscreen__image,
+.lenovo-clocks__primary-image,
+.lenovo-clocks__secondary-image {
+    max-height: 420px;
+}
+
+.lenovo-themes__image,
+.lenovo-dual-system__image {
+    max-height: 740px;
+}
+
+.lenovo-splitscreen__image {
+    max-height: 520px;
+}
+
+.lenovo-themes__list,
+.lenovo-dual-system__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: lenovo-counter;
+}
+
+.lenovo-themes__list > li,
+.lenovo-dual-system__list > li {
+    counter-increment: lenovo-counter;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 12px;
+    align-items: start;
+}
+
+.lenovo-themes__list > li + li,
+.lenovo-dual-system__list > li + li {
+    margin-top: 12px;
+}
+
+.lenovo-themes__list > li::before,
+.lenovo-dual-system__list > li::before {
+    content: counter(lenovo-counter) ".";
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.5;
+    color: var(--lenovo-heading);
+}
+
+.lenovo-themes__list > li,
+.lenovo-dual-system__list > li,
+.lenovo-display__list > li,
+.lenovo-performance__list > li,
+.lenovo-cameras__list > li,
+.lenovo-connectivity__list > li,
+.lenovo-audio__list > li,
+.lenovo-bluetooth__list > li,
+.lenovo-splitscreen__list > li,
+.lenovo-splitscreen__apps > li,
+.lenovo-clocks__side > p {
+    width: 100%;
+    margin-inline: 0;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--lenovo-text);
+    overflow-wrap: anywhere;
+    text-align: left;
+}
+
+.lenovo-themes__list > li {
+    font-weight: 700;
+}
+
+.lenovo-dual-system__content {
+    display: grid;
+    gap: 18px;
+    min-width: 0;
+}
+
+.lenovo-dual-system__content > h2 {
+    width: 100%;
+    margin: 0;
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.2;
+    color: var(--lenovo-heading);
+    text-align: left;
+}
+
+.lenovo-display__content,
+.lenovo-performance__content,
+.lenovo-cameras__content,
+.lenovo-connectivity__content,
+.lenovo-audio__content,
+.lenovo-bluetooth__content,
+.lenovo-splitscreen__content,
+.lenovo-clocks__side {
+    display: grid;
+    align-content: center;
+    justify-items: start;
+    min-width: 0;
+}
+
+.lenovo-display__list,
+.lenovo-performance__list,
+.lenovo-cameras__list,
+.lenovo-connectivity__list,
+.lenovo-audio__list,
+.lenovo-bluetooth__list,
+.lenovo-splitscreen__list,
+.lenovo-splitscreen__apps {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    justify-items: start;
+    text-align: left;
+}
+
+.lenovo-display__list,
+.lenovo-performance__list,
+.lenovo-cameras__list,
+.lenovo-connectivity__list,
+.lenovo-audio__list,
+.lenovo-bluetooth__list {
+    gap: 12px;
+}
+
+.lenovo-splitscreen__list {
+    gap: 14px;
+}
+
+.lenovo-splitscreen__apps {
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.lenovo-splitscreen__apps > li {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--lenovo-muted);
+}
+
+.lenovo-clocks__side {
+    gap: 16px;
+    align-content: start;
+}
+
+.lenovo-clocks__side > p {
+    margin: 0;
+}
+
+@media (min-width: 768px) {
+    .lenovo-description > * + * {
+        margin-top: 36px;
+    }
+
+    .lenovo-hero {
+        grid-template-columns: minmax(0, 1fr) minmax(360px, 0.9fr);
+        align-items: center;
+    }
+
+    .lenovo-hero__image {
+        max-height: 620px;
+    }
+
+    .lenovo-feature-banner img {
+        max-height: 940px;
+    }
+
+    .lenovo-final-banner__image {
+        max-height: 760px;
+    }
+
+    .lenovo-themes__layout,
+    .lenovo-splitscreen {
+        grid-template-columns: minmax(0, var(--lenovo-text-width)) minmax(320px, 420px);
+        gap: var(--lenovo-gap-lg);
+    }
+
+    .lenovo-dual-system,
+    .lenovo-performance,
+    .lenovo-connectivity,
+    .lenovo-bluetooth,
+    .lenovo-clocks {
+        grid-template-columns: minmax(280px, var(--lenovo-media-width)) minmax(0, var(--lenovo-text-width));
+        gap: var(--lenovo-gap-lg);
+    }
+
+    .lenovo-display,
+    .lenovo-cameras,
+    .lenovo-audio {
+        grid-template-columns: minmax(0, var(--lenovo-text-width)) minmax(280px, var(--lenovo-media-width));
+        gap: var(--lenovo-gap-lg);
+    }
+
+    .lenovo-audio__content {
+        order: 1;
+    }
+
+    .lenovo-audio__media {
+        order: 2;
+    }
+
+    .lenovo-bluetooth__media {
+        order: 1;
+    }
+
+    .lenovo-bluetooth__content {
+        order: 2;
+    }
+
+    .lenovo-display__image,
+    .lenovo-performance__image,
+    .lenovo-cameras__image,
+    .lenovo-connectivity__image,
+    .lenovo-audio__image,
+    .lenovo-bluetooth__image,
+    .lenovo-clocks__primary-image,
+    .lenovo-clocks__secondary-image {
+        max-height: 320px;
+    }
+
+    .lenovo-themes__image,
+    .lenovo-dual-system__image {
+        max-height: 640px;
+    }
+
+    .lenovo-splitscreen__image {
+        max-height: 420px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .lenovo-description > * + * {
+        margin-top: 44px;
+    }
+
+    .lenovo-hero__content {
+        min-height: 680px;
+        gap: 30px;
+    }
+
+    .lenovo-hero__image {
+        max-height: 680px;
+    }
+
+    .lenovo-logo {
+        font-size: 86px;
+        letter-spacing: -0.03em;
+    }
+
+    .lenovo-brilliant {
+        padding: 12px 20px;
+        font-size: 22px;
+    }
+
+    .lenovo-hero__title-line {
+        font-size: 58px;
+    }
+
+    .lenovo-hero__models {
+        padding-top: 28px;
+    }
+
+    .lenovo-hero__models-title {
+        margin-bottom: 14px;
+        font-size: 34px;
+    }
+
+    .lenovo-hero__models-text {
+        font-size: 24px;
+    }
+
+    .lenovo-themes {
+        gap: 26px;
+    }
+
+    .lenovo-feature-banner img {
+        max-height: 1020px;
+    }
+
+    .lenovo-final-banner__image {
+        max-height: 820px;
+    }
+
+    .lenovo-themes__intro p:first-child {
+        font-size: 34px;
+    }
+
+    .lenovo-themes__intro p:last-child {
+        font-size: 20px;
+    }
+
+    .lenovo-themes__layout {
+        grid-template-columns: minmax(0, var(--lenovo-text-width)) minmax(400px, 480px);
+        align-items: stretch;
+        gap: 18px;
+    }
+
+    .lenovo-themes__media,
+    .lenovo-dual-system__media,
+    .lenovo-display__media,
+    .lenovo-performance__media,
+    .lenovo-cameras__media,
+    .lenovo-connectivity__media,
+    .lenovo-audio__media,
+    .lenovo-bluetooth__media {
+        align-self: stretch;
+        align-items: stretch;
+    }
+
+    .lenovo-themes__media {
+        max-width: 480px;
+    }
+
+    .lenovo-dual-system__content > h2 {
+        font-size: 34px;
+    }
+
+    .lenovo-dual-system {
+        grid-template-columns: minmax(360px, 420px) minmax(0, var(--lenovo-text-width));
+        align-items: stretch;
+    }
+
+    .lenovo-dual-system__media {
+        max-width: 420px;
+    }
+
+    .lenovo-display,
+    .lenovo-cameras {
+        grid-template-columns: minmax(0, var(--lenovo-text-width)) minmax(420px, 500px);
+        align-items: stretch;
+    }
+
+    .lenovo-performance,
+    .lenovo-connectivity,
+    .lenovo-audio,
+    .lenovo-bluetooth {
+        grid-template-columns: minmax(420px, 500px) minmax(0, var(--lenovo-text-width));
+        align-items: stretch;
+    }
+
+    .lenovo-display__media,
+    .lenovo-performance__media,
+    .lenovo-cameras__media,
+    .lenovo-connectivity__media,
+    .lenovo-audio__media,
+    .lenovo-bluetooth__media {
+        max-width: 500px;
+    }
+
+    .lenovo-themes__image,
+    .lenovo-dual-system__image,
+    .lenovo-display__image,
+    .lenovo-performance__image,
+    .lenovo-cameras__image,
+    .lenovo-connectivity__image,
+    .lenovo-audio__image,
+    .lenovo-bluetooth__image {
+        max-height: none;
+    }
+
+    .lenovo-performance__content,
+    .lenovo-connectivity__content,
+    .lenovo-bluetooth__content {
+        justify-items: center;
+    }
+
+    .lenovo-performance__list,
+    .lenovo-connectivity__list,
+    .lenovo-bluetooth__list {
+        width: auto;
+        max-width: 540px;
+    }
+
+    .lenovo-bluetooth__content {
+        align-content: center;
+        text-align: center;
+    }
+
+    .lenovo-bluetooth__list {
+        justify-items: center;
+        text-align: center;
+    }
+
+    .lenovo-clocks__side {
+        grid-template-columns: minmax(0, 1fr);
+        row-gap: 16px;
+        align-content: start;
+    }
+
+    .lenovo-clocks__secondary-media {
+        max-width: 420px;
+        align-self: start;
+    }
+
+    .lenovo-themes__list > li::before,
+    .lenovo-dual-system__list > li::before,
+    .lenovo-themes__list > li,
+    .lenovo-dual-system__list > li,
+    .lenovo-display__list > li,
+    .lenovo-performance__list > li,
+    .lenovo-cameras__list > li,
+    .lenovo-connectivity__list > li,
+    .lenovo-audio__list > li,
+    .lenovo-bluetooth__list > li,
+    .lenovo-splitscreen__list > li,
+    .lenovo-clocks__side > p {
+        font-size: 22px;
+    }
+
+    .lenovo-splitscreen__apps > li {
+        font-size: 18px;
+    }
+
+    .lenovo-cameras__image,
+    .lenovo-connectivity__image,
+    .lenovo-audio__image,
+    .lenovo-clocks__primary-image {
+        max-height: 360px;
+    }
+
+    .lenovo-splitscreen__image {
+        max-height: 520px;
+    }
+}
+
+
+    
+/* =============================================== */
+/*              EDOTEC                             */
+/* =============================================== */
+
+/* DO NOT REMOVE */
+div#powered {
+    display: none !important;
+}
+/* DO NOT REMOVE */
+.edotec-b2b .c-header__menus-line  {
+    background: #3a7dbc;
+}
+
+.c-header__menus-line {
+    background: #e42427;
+}
+
+.c-header__menu-tree {
+    background: #505063 !important;
+}
+
+.c-box-custom-categories__category-title-wrapper {
+    display: none !important;
+}
+
+.c-box-deals::before, .c-box-brands::before {
+    background: linear-gradient(90deg, #414142 0%, #E42126 100%) !important;
+}
+
+.c-box-deals::after, .c-box-brands::after {
+    background: linear-gradient(90deg, #414142 0%, #E42126 100%) !important;
+}
+
+.c-header_search_form {
+    border: 1px solid #E42126 !important;
+}
+
+.c-header__search-button:before {
+    color: #414142 !important;
+}
+
+.c-header__phone-number:before {
+    color: #E42126 !important;
+}
+.c-product-page__product-price-section .u-price__base__label {
+    text-align: center;
+    margin: 4px 0 0 0;
+}
+.c-box-easy-banner__product-prices .c-price-exclude-taxes__no-wholesale-price-list-price.taxed-price-value {
+    background: linear-gradient(to right, #414142 0%, #E42126 100%) !important;
+}
+
+/*.c-box-easy-banner__buy-product-submit.js-button-add-to-cart, .c-box-easy-banner__view-details-link, */
+/*.c-box-deals__buy-product-button.js-button-add-to-cart.o-button-add-to-cart.u-designer-button, */
+/*.c-product-grid__buy-product-submit.js-button-add-to-cart.o-button-add-to-cart-submit.u-designer-button-submit,*/
+/*.o-box-product__buy-product-submit.js-button-add-to-cart.o-button-add-to-cart-submit.u-designer-button-submit,*/
+/*.c-product-grid__view-details-link.o-button-view-details-submit.u-designer-button-submit, */
+/*.c-button.c-button__add-to-cart.js-button-add-to-cart.o-button-add-to-cart-submit.u-designer-button-submit,*/
+/*.c-quick-buy__button.o-button-simple-submit.u-designer-button-submit,*/
+/*.c-popup-promotion__subscribe-button-submit.o-button-simple-submit.u-designer-button-submit,*/
+/*.c-product-listing__buy-product-submit, .c-product-listing__view-details-link,*/
+/*.c-rate-product__close-popup-button-input.o-button-simple-submit.u-designer-button-submit {*/
+
+.c-box-easy-banner__buy-product-submit, .c-box-easy-banner__view-details-link, 
+.c-box-deals__buy-product-button, .c-product-grid__buy-product-submit,
+.o-box-product__buy-product-submit, .c-product-grid__view-details-link, 
+.c-button.c-button__add-to-cart, .c-quick-buy__button,
+.c-popup-promotion__subscribe-button-submit, .c-product-listing__buy-product-submit, 
+.c-product-listing__view-details-link, .c-rate-product__close-popup-button-input,
+.c-product-comparison-box__show-comparison-link, .c-product-comparison-page__add-to-cart-input-submit,
+.c-header-mini-cart__view-checkout-link, .c-view-cart__one-page-checkout-button,
+.o-box-product__view-details-link, .c-login-info__register-form-link,
+.o-button-simple-submit {
+    background: #414142 !important;
+    transition: background 0.6s ease !important;
+}
+
+.c-box-blog-articles__view-all-articles-link {
+    color: #FFFFFF !important;
+    border-color: #414142 !important;
+    background: #414142 !important;
+    transition: background 0.6s ease !important;
+}
+.c-product-grid__product-price .u-price__single-del__value {
+    font-size: 14px;
+}
+.c-product-grid__product-price .u-price__single-big__value {
+    font-weight: 500;
+    font-size: 18px;
+}
+.c-product-grid__wrapper .c-product-grid__price-and-brand > div:first-child {
+    text-align: left;
+}
+.c-footer__menu-name {
+    white-space: normal;
+}
+.c-box-easy-banner .c-box-easy-banner__box-content .u-price__single-big__value:not(.u-price__dual-currency) {
+    color: #fff !important;
+}
+
+/*.c-box-easy-banner__buy-product-submit.js-button-add-to-cart:hover, .c-box-easy-banner__view-details-link:hover, */
+/*.c-box-deals__buy-product-button.js-button-add-to-cart.o-button-add-to-cart.u-designer-button:hover, */
+/*.c-product-grid__buy-product-submit.js-button-add-to-cart.o-button-add-to-cart-submit.u-designer-button-submit:hover,*/
+/*.o-box-product__buy-product-submit.js-button-add-to-cart.o-button-add-to-cart-submit.u-designer-button-submit:hover,*/
+/*.c-product-grid__view-details-link.o-button-view-details-submit.u-designer-button-submit:hover, */
+/*.c-button.c-button__add-to-cart.js-button-add-to-cart.o-button-add-to-cart-submit.u-designer-button-submit:hover,*/
+/*.c-quick-buy__button.o-button-simple-submit.u-designer-button-submit:hover,*/
+/*.c-popup-promotion__subscribe-button-submit.o-button-simple-submit.u-designer-button-submit:hover,*/
+/*.c-product-listing__buy-product-submit:hover, .c-product-listing__view-details-link:hover,*/
+/*.c-rate-product__close-popup-button-input.o-button-simple-submit.u-designer-button-submit:hover {*/
+
+.c-box-easy-banner__buy-product-submit:hover, .c-box-easy-banner__view-details-link:hover, 
+.c-box-deals__buy-product-button:hover, .c-product-grid__buy-product-submit:hover,
+.o-box-product__buy-product-submit:hover, .c-product-grid__view-details-link:hover, 
+.c-button.c-button__add-to-cart:hover, .c-quick-buy__button:hover,
+.c-popup-promotion__subscribe-button-submit:hover, .c-product-listing__buy-product-submit:hover, 
+.c-product-listing__view-details-link:hover, .c-rate-product__close-popup-button-input:hover,
+.c-product-comparison-box__show-comparison-link:hover, .c-product-comparison-page__add-to-cart-input-submit:hover,
+.c-header-mini-cart__view-checkout-link:hover, .c-view-cart__one-page-checkout-button:hover,
+.o-box-product__view-details-link:hover, .c-login-info__register-form-link:hover,
+.o-button-simple-submit:hover {
+    background: #E42126 !important;
+    transition: background 0.6s ease !important;
+}
+
+.c-box-blog-articles__view-all-articles-link:hover {
+    color: #FFFFFF !important;
+    border-color: #E42126 !important;
+    background: #E42126 !important;
+    transition: background 0.6s ease !important;
+}
+
+.c-featured-category__title-content-link {
+    color: #E42126 !important;
+}
+
+.c-featured-category__title-content::before {
+    background: #E42126 !important;
+}
+
+.c-product-grid__wrapper .c-product-grid__product-title-link.js-has-data-productId {
+    color: #414142 !important;
+}
+
+.c-price-exclude-taxes__final-price-withtax-price.price-value.price-is-discounted{
+    color: #E42126 !important;
+}
+
+.c-price-exclude-taxes__no-wholesale-price-list-price.price-value {
+    /*color: #414142 !important;*/
+    color: #E42126 !important;
+}
+
+.c-box-deals__product-title-link {
+    color: #414142 !important;
+}
+
+.c-box-deals__box-title {
+    background: linear-gradient(90deg, #414142 0%, #E42126 100%) !important;
+}
+
+.c-countdown-product-grid__unit-of-time {
+    background: linear-gradient(90deg, #414142 0%, #E42126 100%) !important;
+}
+
+.c-footer__category-link.c-footer__node-level--0 {
+    color: #E42126 !important;
+}
+
+.c-box-new-products__product-title-link.o-box-products__title-link {
+    color: #414142 !important;
+}
+
+.o-box-title {
+    color: #E42126 !important;
+}
+
+.o-box-title::before {
+    border-bottom-color: #E42126 !important;
+}
+
+.o-title__page-title-content {
+    color: #E42126 !important;
+}
+
+.c-header__cart-items-count {
+    background: #E42126 !important;
+}
+
+.c-header__search-tool select {
+    border-color: #E42126 !important;
+}
+
+.c-footer__gdpr {
+    background: #414142 !important;
+}
+
+.c-box-news__news-title-link {
+    color: #E42126 !important;
+}
+
+.c-box-news__item.item {
+    border-color: #414142 !important;
+}
+
+.c-box-news__item.item:hover {
+    border-color: #E42126 !important;
+}
+
+.c-layout-bottom .c-box-news__subscribe-link::before, .c-layout-bottom .c-box-news__view-all-link::before {
+    background: #E42126 !important;
+}
+
+.c-layout-bottom .c-box-news__subscribe-link:hover, .c-layout-bottom .c-box-news__view-all-link:hover {
+    color: #E42126 !important;
+}
+
+.c-header__mobile-menu-nav-buttons::after {
+    background: linear-gradient(90deg, #414142 0%, #E42126 100%) !important;
+}
+
+.c-header__menus-line::after {
+    background: linear-gradient(90deg, #414142 0%, #E42126 100%) !important;
+}
+
+.bx-prev:hover, .bx-next:hover{
+    border-color: #E42126 !important;
+}
+
+.c-product-grid__wrapper .c-product-grid__discount-percent {
+    background: linear-gradient(90deg, #414142 0%, #E42126 100%) !important;
+}
+
+.c-product-grid__comparison-button-label:hover::before {
+    background-color: #E42126 !important;
+}
+
+.c-footer__back-top-button-link {
+    color: #E42126 !important;
+}
+
+.c-header__top-menu-item:hover .c-header__top-menu-link.tab{
+    color: white !important;
+    background-color: #414142 !important;
+}
+
+/*.c-header__menu-tree.js-desktop-menu-item-nav {*/
+/*    background: #414142 !important;*/
+/*}*/
+
+.c-header__menu-tree.js-desktop-menu-item-nav {
+    background: #E42126 !important;
+}
+
+.c-header__menu-tree.js-desktop-menu-item-nav:hover {
+    background: #414142 !important;
+}
+
+.c-header__currency-selector.selected {
+    color: #E42126 !important;
+}
+
+.c-header__currency-selector:hover, .c-header__profile_link:hover,
+.c-header__profile-label-link:hover, .c-header__currency-code-wrapper:hover {
+    color: #E42126 !important;
+}
+
+.c-box-main-menu__item:hover .c-box-main-menu__item-link {
+    color: #E42126 !important;
+}
+
+.c-mega-menu__title-box span {
+    color: #E42126 !important;
+}
+
+.c-mega-menu__content-box .c-box-categories__category-name:hover {
+    color: #E42126 !important;
+}
+
+.c-box-categories__category-title-link:hover .c-box-categories__category-name {
+    color: #E42126 !important;
+}
+
+.c-header__phone-number:hover {
+    color: #E42126 !important;
+}
+
+.c-footer__phone-number:hover, .c-footer__email-link:hover {
+    color: #E42126 !important;
+}
+
+.c-footer__email-label:before, .c-footer__phone-label:before {
+    color: #E42126 !important;
+}
+
+.c-breadcrumb__item--last {
+    color: #E42126 !important;
+}
+
+.c-product-page__comparison-button-link.is-in-compare-list::before {
+    color: #000812 !important;
+}
+
+.c-product-page__comparison-button-link.is-in-compare-list:hover::before {
+    color: #E42126 !important;
+}
+
+.c-product-page__comparison-button-link:hover, 
+.c-product-page__rate-button:hover {
+    color: #E42126 !important;
+}
+
+.c-product-page__comparison-button-link:hover::before {
+    background: #E42126 !important;
+}
+
+.c-product-page__rate-button:hover::before, .c-product-page__button-wishlist:hover::before {
+    color: #E42126 !important;
+}
+
+.c-product-page__tabs-menu-item-link {
+    color: #E42126 !important;
+}
+
+.c-quick-buy__input {
+    background: #FFF9F9 !important;
+    border-color: #E42126 !important;
+}
+
+input:checked {
+  accent-color: #E42126 !important;
+}
+
+.c-product-page__quick-buy-content::before {
+    border-color: #414142 !important;
+}
+
+.c-product-page__quick-buy-content:hover::before {
+    border-color: #E42126 !important;
+}
+
+.c-footer__menu-links:hover {
+    color: #E42126 !important;
+}
+
+.c-footer__menu-links:hover .c-footer__menu-name {
+    color: #E42126 !important;
+}
+
+.c-footer__gdpr-policy a:hover {
+    color: #E42126 !important;
+}
+
+.c-footer__gdpr-link:hover {
+    color: #E42126 !important;
+}
+
+.c-footer__gdpr-link:hover::before {
+    color: #E42126 !important;
+}
+
+.c-footer__badge-wrapper {
+display: flex;
+flex-wrap: wrap;
+max-width: 1448px;
+padding: 0 20px;
+margin: 0 auto;
+width: 100%;
+justify-content: center;
+}
+
+.footer__badge {
+padding: 12px 24px 24px 0;
+}
+
+.c-header__menu-tree::before {
+background: #E42126 !important;
+}
+
+.c-header__menu-tree:hover::before {
+background: #414142 !important;
+}
+
+.c-header__menu-tree {
+    /*margin-bottom: 90px;*/
+    height: 35px;
+    margin-bottom: -25px;
+}
+
+/*.c-header__menus-line {*/
+/*    margin-top: 40px;*/
+/*}*/
+
+
+.c-header__inner-menus-line {
+    height: 60px;
+}
+
+.c-header__top-menu-item {
+    margin-bottom: -14px;
+}
+
+.c-footer__seo-categories, .c-footer__top-section, .c-footer__badge-wrapper {
+    background: #F0F0F0 !important;
+}
+
+@media only screen and (max-width: 1110px) {
+    .c-product-page__tabs-menu-item.active {
+        background: linear-gradient(90deg, #414142 0%, #E42126 100%) !important;
+    }
+}
+
+.c-sort-view__sort-by-products-per-page select {
+    color: #414142 !important;
+    background: #F6F6F6 !important;
+    border: 1px solid #414142 !important;
+}
+
+.c-sort-view__sort-by-products-per-page select:focus {
+    border-color: #414142 !important;
+}
+
+.c-footer__seo-categories-content.is-active {
+    max-height: 4100px !important;;
+}
+
+.c-pager__tooltip {
+    border-bottom-color: #E42126 !important;
+}
+
+.c-pager__tooltip::before {
+    border-top-color: #E42126 !important;
+}
+
+.c-filter-attribute__title{
+    color: #E42126 !important;
+}
+
+.c-filter-links__filters-link:hover{
+    color: #E42126 !important;
+}
+
+.c-filter-links__filters-link::before{
+    background: #E42126 !important;
+}
+
+.c-filter-links__filters-wrapper {
+    color: #E42126 !important;
+}
+
+/*.c-filter-links__filters-list {*/
+ul {
+    scrollbar-color: #414142 #f2f9ff !important;
+}
+
+.c-filter-multiselect-widget__wrapper:hover > label {
+    color: #E42126 !important;
+}
+
+.c-filter-links-compact__link:hover {
+    background: #E42126 !important;
+}
+
+input[type="checkbox"]:checked + label::before {
+    border-color: #E42126 !important;
+    background: #E42126 !important;
+}
+
+.c-product-grid__attributes-item::before {
+    background: #E42126 !important;
+}
+
+.c-tab-attribute__wrapper:nth-child(odd) {
+    background: #F0F0F0 !important;
+}
+
+.c-product-page__quick-buy-toggle, .c-view-cart__sidebar-info-inner {
+    background: #F0F0F0 !important;
+    border-color: #DEDEDE !important;
+}
+
+.c-view-cart__order-grand-total-amount::after, .c-view-cart__order-grand-total-amount::before {
+    background: #DEDEDE !important;
+}
+
+.c-view-cart__buttons {
+    border-top: 3px double #DEDEDE !important;
+}
+
+.c-product-page__product-info-inner {
+    border-color: #DEDEDE !important;
+}
+
+.c-tab-attribute__label {
+    color: #414142 !important;
+}
+
+.c-product-comparison-box__counter {
+    background: #E42126 !important;
+}
+
+.c-product-comparison-box__box-title {
+    color: #E42126 !important;
+}
+
+.c-product-page__button-wishlist {
+    color: #E42126 !important;
+}
+
+.c-wishlist-notlogged-page__success {
+    background: #E42126 !important;
+}
+
+.c-product-page__add-to-wishlist-button .c-product-page__button-wishlist.is-in-wishlist::before {
+    color: #E42126 !important;
+}
+
+.c-product-grid__comparison-button-label::before{
+    background: #414142 !important;
+}
+
+.c-breadcrumb__item-product-name {
+    /*border: 1px solid #E42126 !important;*/
+    border: none !important;
+}
+
+.c-box-html__box-content span{
+    color: #E42126 !important;
+}
+
+.c-product-grid__wrapper:hover .c-product-grid__view-content, .c-product-grid__wrapper:hover .c-product-grid__action-buttons, 
+.c-product-grid__wrapper:hover {
+    background: #F0F0F0 !important;
+}
+.c-product-grid__wrapper .c-product-grid__product-image-wrapper {
+    margin: 0 auto 24px auto;
+}
+.c-product-grid__wrapper:hover .c-product-grid__action-buttons {
+    top: 86%;
+}
+
+@media only screen and (min-width: 1110px) {
+    .c-product-grid__wrapper:hover .c-product-grid__view-content {
+        border-bottom-right-radius: 0 !important;
+        border-bottom-left-radius: 0 !important;
+    }
+    
+    .c-product-grid__wrapper:hover .c-product-grid__action-buttons {
+        height: 90px !important;
+    }
+}
+
+.c-product-page__thumb-wrapper.selected .c-product-page__thumb-image {
+    border-color: #E42126 !important;
+}
+
+.c-product-page__thumb-image:hover {
+    border-color: #E42126 !important;
+}
+
+.c-product-page__tabs-menu-item-link::after {
+    background: linear-gradient(90deg, #414142 0%, #E42126 100%) !important;
+}
+
+.c-product-page__tabs-menu-item-link:hover{
+    background: #F0F0F0 !important;
+}
+
+.c-product-page__tabs-menu-item-link::before {
+    border-bottom-color: #993944 !important;
+}
+
+.c-footer__background {
+    background: #f0f0f0 !important;
+}
+
+.o-box-products__wrapper-inner:hover{
+    background: #f0f0f0 !important;
+}
+
+.o-box-products__wrapper-inner:hover .o-box-product__action-buttons {
+        background: #f0f0f0 !important;
+}
+
+.c-box-deals__product-right-info {
+    border: 3px solid #f0f0f0;
+}
+
+@media only screen and (max-width: 1110px) {
+    .c-header__phone-number {
+        background: #f0f0f0 !important;
+        color: #414142 !important;
+    }
+}
+
+.social-network__ig:before, .social-network__fb:before, .social-network__yt:before {
+    color: #414142 !important;
+}
+
+.social-network__ig:hover::before, .social-network__fb:hover::before, .social-network__yt:hover::before {
+    color: #E42126 !important;
+}
+
+.c-breadcrumb__item--last a {
+    color: #E42126 !important;
+}
+
+@media only screen and (max-width: 1110px) {
+    .c-box-main-menu__content.is-moved > .c-box-main-menu__list .is-opened-submenu + .c-box-main-menu__back-button {
+        color: #414142 !important;
+    }
+
+    #responsive-filters.c-box-filter__mobile-filters {
+        /*color: #E42126 !important;*/
+        /*border-color: #E42126 !important;*/
+        color: #414142 !important;
+        border-color: #414142 !important;
+        background: #F6F6F6 !important;
+    }
+    
+    #responsive-filters.c-box-filter__mobile-filters:before {
+        /*color: #E42126 !important;*/
+        color: #414142 !important;
+    }
+    
+    .c-header__compare-button:after {
+        background: linear-gradient(90deg, #414142 0%, #E42126 100%) !important;
+    }
+    
+    .c-box-main-menu__back-button::before {
+        background-color: #414142 !important;
+    }
+}
+
+.c-pager__type-view--grid > a:hover::before {
+    color: #E42126 !important;
+    transition-duration: 0s !important;
+}
+
+.c-breadcrumb__item {
+    color: #414142 !important;
+}
+
+#CookiebotWidget #CookiebotWidget-buttons #CookiebotWidget-btn-change {
+    background-color: #E42126 !important;
+    border-color: #E42126 !important;
+}
+
+#CookiebotWidget .CookiebotWidget-consent-details button {
+    color: #E42126 !important;
+}
+
+#CookiebotWidget .CookiebotWidget-body .CookiebotWidget-consents-list li.CookiebotWidget-approved svg {
+    fill: #E42126 !important;
+}
+
+#CookiebotWidget .CookiebotWidget-logo svg circle {
+    fill: #414142 !important;
+}
+
+@media only screen and (max-width: 1110px) {
+    .c-box-filter .c-box-filter__cancel-filters {
+        background: #414142 !important;
+        top: 13px !important;
+        right: 15px !important;
+    }
+    
+    .c-box-filter .c-box-filter__cancel-filters:hover {
+        background: #E42126 !important;
+    }
+}
+
+.c-box-easy-banner .c-box-easy-banner__box-content .c-price-exclude-taxes__final-price-withtax-price{
+    background: linear-gradient(90deg, #414142 0%, #E42126 100%) !important;
+}
+
+.c-view-cart__free-shipping-message {
+    border-color: #E42126 !important;
+    color: #414142 !important;
+}
+
+/*input {*/
+/*    background-color: #FFF9F9 !important;*/
+/*    border-color: #E42126 !important;*/
+/*}*/
+
+.c-login__email-wrapper input, .c-login__password-wrapper input, .c-register__account-info-list input, .c-captcha__input-wrapper input{
+    background-color: #FFF9F9 !important;
+    border-color: #E42126 !important;
+}
+
+select {
+    background-color: #FFF9F9 !important;
+    border-color: #E42126 !important;
+}
+
+.c-login__forgotten-pass {
+    color: #E42126 !important;
+}
+
+.c-login-info__register-text, .c-login-info__register-text::before {
+    color: #E42126 !important;
+}
+
+.c-login-info__register-text-title {
+    color: #414142 !important;
+}
+
+.c-login-info__register-wrapper {
+    border-right-color: #f0f0f0 !important;
+}
+
+@media only screen and (max-width: 1110px) {
+    .c-breadcrumb {
+        background: white !important;
+    }
+}
+
+.dynamic-page-register select{
+    padding: 12px !important;
+}
+
+.dynamic-page-register .o-custom-select-wrapper select{
+    padding: 12px !important;
+}
+
+@media only screen and (max-width: 1110px) {
+    .c-login__form-wrapper {
+        max-width: 700px !important;
+    }
+    
+    .c-login-info__register-wrapper {
+        padding-right: 0 !important;
+        padding-bottom: 30px !important;
+    }
+    
+    .c-login__form {
+        padding-left: 0 !important;
+    }
+}
+.c-one-page-checkout__shipping-address-company.c-address__input-row.js-customer-field-company.js-customer-field-shipping-company.js-ship-to-address-contents {
+    display: none !important;
+}
+
+.c-box-dd-categories__subcategory-item-link:hover {
+    color: #E42126 !important;
+}
+.c-product-grid__wrapper .c-product-grid__product-title-link {
+    height: 66px !important;
+}
+@media only screen and (max-width: 640px) {
+.c-product-grid__wrapper .c-product-grid__product-title-link {
+    font-size: 16px;
+    line-height: 20px;
+    height: 60px !important;
+}}
+
+.o-product-is-new__icon {
+    background: #414142 !important;
+}
+
+.c-search-grid-page__modify-search-link {
+    color: #E42126 !important;
+    /*border-right-color: #E42126 !important;*/
+    /*color: #414142 !important;*/
+    border-right-color: #414142 !important;
+}
+
+.c-search-grid-page__modify-button-and-pager {
+    background-color: #fff9f9 !important;
+    border-color: #e42126 !important;
+}
+
+
+/* Butoane pagina de produs */
+.c-layout-tmv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap; /* Important pentru desktop */
+    gap: 10px;
+    padding: 20px;
+    box-sizing: border-box;
+    margin: 10px;
+}
+
+.myButton {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff linear-gradient(to bottom, #ffffff 5%, #f6f6f6 100%);
+    box-shadow: inset 1px 5px 5px 5px #ffffff;
+    border-radius: 10px;
+    border: 2px solid #dcdcdc;
+    color: #666666;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 16px 43px;
+    text-decoration: none;
+    text-shadow: 0 1px 0 #ffffff;
+    text-align: center;
+    cursor: pointer;
+
+    /* Stiluri desktop (default) */
+    width: auto;
+    min-width: 200px;
+}
+
+.myButton:hover {
+    color: red;
+}
+
+/* === Media query pentru mobil/tabletă === */
+@media (max-width: 768px) {
+    .c-layout-tmv {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 0 20px;
+    }
+
+    .myButton {
+        /*width: 100%;*/
+        margin: 10px 0;
+    }
+}
+
+
+/* Distanta butoane fata de panoul de adauga in cos*/
+.c-product__top-area {
+  margin-bottom: 10px;
+}
